@@ -1,0 +1,1 @@
+from mas_framework.llm.embedding_loader import get_sentence_embedding
